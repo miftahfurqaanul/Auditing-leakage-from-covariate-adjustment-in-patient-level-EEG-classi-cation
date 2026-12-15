@@ -147,6 +147,19 @@ M.~Rosenblatt, L.~Tejavibulya, R.~Jiang, S.~Noble, D.~Scheinost, {Data leakage
 \newblock \href {https://doi.org/10.1038/s41467-024-46150-w}
   {\path{doi:10.1038/s41467-024-46150-w}}.
 
+\bibitem{snoek2019}
+L.~Snoek, S.~Mileti{\'c}, H.~S. Scholte, {How to control for confounds in
+  decoding analyses of neuroimaging data}, NeuroImage 184 (2019) 741--760.
+\newblock \href {https://doi.org/10.1016/j.neuroimage.2018.09.074}
+  {\path{doi:10.1016/j.neuroimage.2018.09.074}}.
+
+\bibitem{chyzhyk2022}
+D.~Chyzhyk, G.~Varoquaux, M.~Milham, B.~Thirion, {How to remove or control
+  confounds in predictive models, with applications to brain biomarkers},
+  GigaScience 11 (2022) giac014.
+\newblock \href {https://doi.org/10.1093/gigascience/giac014}
+  {\path{doi:10.1093/gigascience/giac014}}.
+
 \bibitem{bayer2022neuroimage}
 J.~M.~M. Bayer, R.~Dinga, S.~M. Kia, A.~R. Kottaram, T.~Wolfers, J.~Lv,
   A.~Zalesky, L.~Schmaal, A.~F. Marquand, {Accommodating site variation in
@@ -191,6 +204,17 @@ M.~Poziomska, M.~Dovgialo, P.~Olbratowski, P.~Niedbalski, P.~Ogniewski,
 \newblock \href {https://doi.org/10.1016/j.neunet.2025.108073}
   {\path{doi:10.1016/j.neunet.2025.108073}}.
 
+\bibitem{gu2023}
+A.~Gu, T.~Dao, {Mamba: linear-time sequence modeling with selective state
+  spaces}, in: Proceedings of the First Conference on Language Modeling (COLM
+  2024), 2024.
+
+\bibitem{wang2025eegmamba}
+J.~Wang, S.~Zhao, Z.~Luo, Y.~Zhou, S.~Li, G.~Pan, {EEGMamba: an EEG foundation
+  model with Mamba}, Neural Netw. 192 (2025) 107816.
+\newblock \href {https://doi.org/10.1016/j.neunet.2025.107816}
+  {\path{doi:10.1016/j.neunet.2025.107816}}.
+
 \bibitem{rutherford2023}
 S.~Rutherford, P.~Barkema, I.~F. Tso, C.~Sripada, C.~F. Beckmann, H.~G. Ruhe,
   A.~F. Marquand, {Evidence for embracing normative modeling}, eLife 12 (2023)
@@ -234,6 +258,13 @@ G.~S. Collins, K.~G.~M. Moons, P.~Dhiman, R.~D. Riley, A.~L. Beam,
   (2024) e078378.
 \newblock \href {https://doi.org/10.1136/bmj-2023-078378}
   {\path{doi:10.1136/bmj-2023-078378}}.
+
+\bibitem{alqurashi2026}
+A.~Alqurashi, A.~Alharthi, A confound-aware framework for multi-class {EEG}
+  classification and explainable model evaluation, Mathematics 14~(13) (2026)
+  2239.
+\newblock \href {https://doi.org/10.3390/math14132239}
+  {\path{doi:10.3390/math14132239}}.
 
 \bibitem{fraza2021}
 C.~J. Fraza, R.~Dinga, C.~F. Beckmann, A.~F. Marquand, {Warped Bayesian linear

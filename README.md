@@ -1,4 +1,4 @@
-# Auditing leakage from covariate adjustment in patient-level EEG classification
+# Auditing covariate-adjustment leakage in patient-level EEG classification with feature-shuffle tests: a simulation and plasmode study
 
 Code, analysis plans, result tables and manuscript sources for a methodological study of **covariate-adjustment
 leakage** in patient-level epilepsy classification from routine EEG (TUH EEG Epilepsy Corpus, TUEP v2.0.1;

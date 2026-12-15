@@ -40,7 +40,7 @@
 
 \begin{frontmatter}
 
-\title{Auditing leakage from covariate adjustment in patient-level EEG classification}
+\title{Auditing covariate-adjustment leakage in patient-level EEG classification with feature-shuffle tests: a simulation and plasmode study}
 
 \author[a]{Miftah Furqaanul Haq}
 \author[a]{Dwi Sunaryono\corref{cor1}}
@@ -56,7 +56,7 @@
 
 \begin{abstract}
 \textbf{Objective:} Clinical electroencephalography (EEG) studies often regress age, sex, or recording era out of features. Such adjustment can itself create spurious accuracy (a leak) from features without disease information. The leak was measured with many EEG windows per patient and with adjustment fitted on controls only (control-referenced adjustment), as in normative models, together with how often an audit errs.
-\textbf{Methods:} Shuffling EEG features between patients removes the EEG--label link but keeps the label--covariate association, so an accuracy gain from adjustment exposes a leak. Exploratory analyses used known-truth simulations and semi-synthetic data (recorded features, covariate-derived labels) from 200 patients of the Temple University Hospital EEG Epilepsy Corpus (TUEP) and 299 independent-cohort subjects.
+\textbf{Methods:} Shuffling EEG features between patients removes the EEG--label link but keeps the label--covariate association, so an accuracy gain from adjustment exposes a leak. Exploratory analyses used known-truth simulations and semi-synthetic data (plasmode: recorded features, covariate-derived labels) from 200 patients of the Temple University Hospital EEG Epilepsy Corpus (TUEP) and 299 independent-cohort subjects.
 \textbf{Results:} At the observed association, adjustment fitted on all training patients added 11.1--12.7 percentage points (pp) of area under the receiver operating characteristic curve to nonlinear classifiers on raw features in both cohorts. Control-referenced adjustment, refitted within each training split, added 4.3 pp to a linear patient-level classifier in TUEP, against 1.7 pp for an equal-sized random reference. On new simulation runs, rules frozen beforehand detected the three cells leaking above 3 pp and raised zero false alarms in 6 to 30 leakage-free audits per audit size, with wide upper 95\% bounds on the false-alarm rate (11.6--45.9\%).
 \textbf{Conclusion:} Depending on the classifier and the fitting population, adjusted EEG classifiers can appear to detect disease from uninformative features. Reporting a feature-shuffle test with and without adjustment, a pilot-planned replicate number, and an acquisition-metadata baseline helps flag such artifacts.
 \end{abstract}

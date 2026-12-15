@@ -229,9 +229,8 @@ S.~Varma, R.~Simon, {Bias in error estimation when using cross-validation for
   {\path{doi:10.1186/1471-2105-7-91}}.
 
 \bibitem{holm1979}
-S.~Holm, \href{https://www.jstor.org/stable/4615733}{{A simple sequentially
-  rejective multiple test procedure}}, Scand. J. Stat. 6~(2) (1979) 65--70.
-\newline\urlprefix\url{https://www.jstor.org/stable/4615733}
+S.~Holm, {A simple sequentially rejective multiple test procedure}, Scand. J.
+  Stat. 6~(2) (1979) 65--70.
 
 \bibitem{bates2024}
 S.~Bates, T.~Hastie, R.~Tibshirani, {Cross-validation: what does it estimate

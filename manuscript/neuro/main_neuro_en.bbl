@@ -101,6 +101,20 @@ V.~van Hees, W.~Otte, {[dataset] EEG data collected with Emotiv device in
 \newblock \href {https://doi.org/10.5281/zenodo.1252141}
   {\path{doi:10.5281/zenodo.1252141}}.
 
+\bibitem{snoek2019}
+L.~Snoek, S.~Mileti{\'c}, H.~S. Scholte, {How to control for confounds in
+  decoding analyses of neuroimaging data}, NeuroImage 184 (2019) 741--760.
+\newblock \href {https://doi.org/10.1016/j.neuroimage.2018.09.074}
+  {\path{doi:10.1016/j.neuroimage.2018.09.074}}.
+
+\bibitem{kia2022}
+S.~M. Kia, H.~Huijsdens, S.~Rutherford, A.~de~Boer, R.~Dinga, T.~Wolfers,
+  P.~Berthet, M.~Mennes, O.~A. Andreassen, L.~T. Westlye, C.~F. Beckmann, A.~F.
+  Marquand, {Closing the life-cycle of normative modeling using federated
+  hierarchical Bayesian regression}, PLoS ONE 17~(12) (2022) e0278776.
+\newblock \href {https://doi.org/10.1371/journal.pone.0278776}
+  {\path{doi:10.1371/journal.pone.0278776}}.
+
 \bibitem{rohira2023}
 V.~Rohira, S.~Chaudhary, S.~Das, K.~P. Miyapuram, {Automatic epilepsy detection
   from EEG signals}, in: Proc. of the 6th Joint International Conference on
@@ -147,12 +161,6 @@ M.~Rosenblatt, L.~Tejavibulya, R.~Jiang, S.~Noble, D.~Scheinost, {Data leakage
 \newblock \href {https://doi.org/10.1038/s41467-024-46150-w}
   {\path{doi:10.1038/s41467-024-46150-w}}.
 
-\bibitem{snoek2019}
-L.~Snoek, S.~Mileti{\'c}, H.~S. Scholte, {How to control for confounds in
-  decoding analyses of neuroimaging data}, NeuroImage 184 (2019) 741--760.
-\newblock \href {https://doi.org/10.1016/j.neuroimage.2018.09.074}
-  {\path{doi:10.1016/j.neuroimage.2018.09.074}}.
-
 \bibitem{chyzhyk2022}
 D.~Chyzhyk, G.~Varoquaux, M.~Milham, B.~Thirion, {How to remove or control
   confounds in predictive models, with applications to brain biomarkers},
@@ -167,14 +175,6 @@ J.~M.~M. Bayer, R.~Dinga, S.~M. Kia, A.~R. Kottaram, T.~Wolfers, J.~Lv,
   NeuroImage 264 (2022) 119699.
 \newblock \href {https://doi.org/10.1016/j.neuroimage.2022.119699}
   {\path{doi:10.1016/j.neuroimage.2022.119699}}.
-
-\bibitem{kia2022}
-S.~M. Kia, H.~Huijsdens, S.~Rutherford, A.~de~Boer, R.~Dinga, T.~Wolfers,
-  P.~Berthet, M.~Mennes, O.~A. Andreassen, L.~T. Westlye, C.~F. Beckmann, A.~F.
-  Marquand, {Closing the life-cycle of normative modeling using federated
-  hierarchical Bayesian regression}, PLoS ONE 17~(12) (2022) e0278776.
-\newblock \href {https://doi.org/10.1371/journal.pone.0278776}
-  {\path{doi:10.1371/journal.pone.0278776}}.
 
 \bibitem{spisak2022}
 T.~Spis{\'a}k, {Statistical quantification of confounding bias in machine
@@ -228,16 +228,16 @@ S.~Varma, R.~Simon, {Bias in error estimation when using cross-validation for
 \newblock \href {https://doi.org/10.1186/1471-2105-7-91}
   {\path{doi:10.1186/1471-2105-7-91}}.
 
-\bibitem{holm1979}
-S.~Holm, {A simple sequentially rejective multiple test procedure}, Scand. J.
-  Stat. 6~(2) (1979) 65--70.
-
 \bibitem{bates2024}
 S.~Bates, T.~Hastie, R.~Tibshirani, {Cross-validation: what does it estimate
   and how well does it do it?}, J. Am. Stat. Assoc. 119~(546) (2024)
   1434--1445.
 \newblock \href {https://doi.org/10.1080/01621459.2023.2197686}
   {\path{doi:10.1080/01621459.2023.2197686}}.
+
+\bibitem{holm1979}
+S.~Holm, {A simple sequentially rejective multiple test procedure}, Scand. J.
+  Stat. 6~(2) (1979) 65--70.
 
 \bibitem{nadeau2003}
 C.~Nadeau, Y.~Bengio, {Inference for the generalization error}, Mach. Learn.
